@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", function(){
 
 
-var phone = "2001030753781";
+var phone = "2005684553421";
 
 
 var pizzas = [
